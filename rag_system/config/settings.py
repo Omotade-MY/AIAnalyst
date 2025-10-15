@@ -11,7 +11,7 @@ if not os.getenv("USER_AGENT"):
 @dataclass
 class Config:
     # Gemini Settings
-    GOOGLE_API_KEY: str = os.getenv("GOOGLE_API_KEY", "AIzaSyDaGOn9OI3gj-PRAdGpqLkNCK0GB--k72w")
+    GOOGLE_API_KEY: str = os.getenv("GOOGLE_API_KEY")
     GEMINI_MODEL: str = "gemini-2.5-flash"
     
     # ChromaDB Settings
